@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zulfan - Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ROOT WARNA (UPDATED) */
+:root {
+    --primary-color: #6366f1;
+    --secondary-color: #8b5cf6;
+    --accent-color: #06b6d4;
+
+    --bg-dark: #0f172a;
+    --bg-light: #1e293b;
+
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+
+    --card-bg: rgba(30, 41, 59, 0.7);
+
+    --gradient: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    position: sticky;
+    top: 0;
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--text-primary);
+    font-weight: bold;
+    text-decoration: none;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* SECTION OFFSET */
+section {
+    scroll-margin-top: 80px;
+    padding: 80px 0;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: var(--gradient);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+/* ABOUT */
+.about-box {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* TITLE */
+.section-title {
+    margin-bottom: 20px;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* PROJECT */
+.projects-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.project-card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT */
+.contact-form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--text-secondary);
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav-bar">
+        <a href="#home" class="logo">jul.Dev</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="container">
+        <h1>Muhammad Zulfan Zauqi</h1>
+        <a href="#projects" class="btn">Lihat Portfolio</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <div class="about-box">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p>saya seorang pelajar SMK 
+                yang sedang mendalami berbagai bahasa pemrograman seperti 
+                HTML, CSS, JavaScript, dan Python, dll.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">Project</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>desain figma</h3>
+                <p>Membuat desain tampilan aplikasi modern menggunakan Figma.</p>
+            </div>
+             <div class="project-card">
+                <h3>Website Portfolio</h3>
+                <p>
+                    Membuat website portfolio pribadi menggunakan HTML dan CSS 
+                    dengan tampilan modern serta animasi sederhana.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Kontak</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Nama">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Pesan"></textarea>
+            <button class="btn">Kirim</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Zulfan</p>
+</footer>
+
+</body>
+</html>

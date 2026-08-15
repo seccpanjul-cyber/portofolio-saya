@@ -1,3 +1,61 @@
 git clone
 branch
 git status
+git commit -m "create note"
+git push origin main
+
+PS C:\xampp83\htdocs\portofolio-saya> git status
+On branch main
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        note.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\xampp83\htdocs\portofolio-saya> git add . 
+PS C:\xampp83\htdocs\portofolio-saya> git status
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   note.txt
+
+PS C:\xampp83\htdocs\portofolio-saya> git commit -m "create note"
+[main 4dee1c8] create note
+ 1 file changed, 3 insertions(+)
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+PS C:\xampp83\htdocs\portofolio-saya> git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 297 bytes | 99.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/seccpanjul-cyber/portofolio-saya.git
+   ea52e28..4dee1c8  main -> main
+PS C:\xampp83\htdocs\portofolio-saya> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   note.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\xampp83\htdocs\portofolio-saya> 
+PS C:\xampp83\htdocs\portofolio-saya> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   note.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\xampp83\htdocs\portofolio-saya>     
